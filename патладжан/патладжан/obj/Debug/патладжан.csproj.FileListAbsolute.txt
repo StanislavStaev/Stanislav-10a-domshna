@@ -1,0 +1,7 @@
+D:\Users\Станислав\Desktop\патладжан\патладжан\bin\Debug\патладжан.exe.config
+D:\Users\Станислав\Desktop\патладжан\патладжан\bin\Debug\патладжан.exe
+D:\Users\Станислав\Desktop\патладжан\патладжан\bin\Debug\патладжан.pdb
+D:\Users\Станислав\Desktop\патладжан\патладжан\obj\Debug\патладжан.csproj.AssemblyReference.cache
+D:\Users\Станислав\Desktop\патладжан\патладжан\obj\Debug\патладжан.csproj.CoreCompileInputs.cache
+D:\Users\Станислав\Desktop\патладжан\патладжан\obj\Debug\патладжан.exe
+D:\Users\Станислав\Desktop\патладжан\патладжан\obj\Debug\патладжан.pdb
