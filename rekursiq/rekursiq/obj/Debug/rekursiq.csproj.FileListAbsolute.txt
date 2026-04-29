@@ -1,0 +1,7 @@
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\bin\Debug\rekursiq.exe.config
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\bin\Debug\rekursiq.exe
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\bin\Debug\rekursiq.pdb
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\obj\Debug\rekursiq.csproj.AssemblyReference.cache
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\obj\Debug\rekursiq.csproj.CoreCompileInputs.cache
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\obj\Debug\rekursiq.exe
+D:\Users\Станислав\Desktop\rekursiq\rekursiq\obj\Debug\rekursiq.pdb

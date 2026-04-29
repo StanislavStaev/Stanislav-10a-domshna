@@ -1,0 +1,7 @@
+D:\Users\Станислав\Desktop\rekursiq\zad6\bin\Debug\zad6.exe.config
+D:\Users\Станислав\Desktop\rekursiq\zad6\bin\Debug\zad6.exe
+D:\Users\Станислав\Desktop\rekursiq\zad6\bin\Debug\zad6.pdb
+D:\Users\Станислав\Desktop\rekursiq\zad6\obj\Debug\zad6.csproj.AssemblyReference.cache
+D:\Users\Станислав\Desktop\rekursiq\zad6\obj\Debug\zad6.csproj.CoreCompileInputs.cache
+D:\Users\Станислав\Desktop\rekursiq\zad6\obj\Debug\zad6.exe
+D:\Users\Станислав\Desktop\rekursiq\zad6\obj\Debug\zad6.pdb
