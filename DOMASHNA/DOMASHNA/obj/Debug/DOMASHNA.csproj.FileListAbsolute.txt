@@ -1,0 +1,7 @@
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\bin\Debug\DOMASHNA.exe.config
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\bin\Debug\DOMASHNA.exe
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\bin\Debug\DOMASHNA.pdb
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\obj\Debug\DOMASHNA.csproj.AssemblyReference.cache
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\obj\Debug\DOMASHNA.csproj.CoreCompileInputs.cache
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\obj\Debug\DOMASHNA.exe
+D:\Users\Станислав\Desktop\DOMASHNA\DOMASHNA\obj\Debug\DOMASHNA.pdb
